@@ -1,0 +1,11 @@
+[target.riscv64gc-unknown-none-elf]
+rustflags = [
+    # Use the custom linker script to define memory layout
+    "-C", "link-arg=-Tsrc/linker.ld",
+]
+
+[profile.release]
+panic = "abort"
+
+[profile.dev]
+panic = "abort"
